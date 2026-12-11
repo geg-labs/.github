@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./docs/banner.png" alt="geg-tomd Banner" width="200">
+    <img src="../docs/banner.png" alt="geg-tomd Banner" width="200">
 </p>
 
 <h1 align="center">geg-labs</h1>
