@@ -24,4 +24,4 @@ a 10% e um **glifo branco** no centro que diz o que o app faz. Cada app tem a su
   **Ícone de app** reserva (gradiente da casa + glifo).
 - O arredondamento é decidido onde o ícone aparece (no cartão, raio 14 com 52).
 
-**Nível Família/Livre:** o gradiente pode ser de outro matiz, mas mantenha o glifo branco e as faixas onduladas.
+**Em apps que mudaram de cor:** o gradiente acompanha a nova cor; o glifo branco e as faixas onduladas são o que mantém o ar de família.

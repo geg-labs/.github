@@ -31,8 +31,8 @@ Verde da marca (logo): `#74C01C` → `#00940F`.
 Sobre o gradiente, use branco: texto e ícones `#FFFFFF`; chip não selecionado com fundo branco a 16% (`#29FFFFFF`) e
 borda branca a 35% (`#59FFFFFF`); chip selecionado com fundo branco e texto `#146C12`.
 
-**Nível Família:** pode trocar `primaria`, `sobre-primaria`, `primaria-suave`, `sobre-primaria-suave` e o gradiente por
-outro matiz, desde que o texto sobre `primaria` tenha contraste de pelo menos 4,5:1 nos dois temas.
+**Trocando as cores (nível Base, depois do MVP):** mude os valores, não os nomes. Mantenha contraste de pelo menos
+4,5:1 entre texto e fundo (inclusive sobre `primaria`) nos dois temas.
 
 ## Tipografia
 | Estilo | Fonte / peso | Tamanho / linha | Uso |
